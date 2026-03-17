@@ -43,6 +43,7 @@ input, button, textarea, select {
 /*COLOR PALETTE*/
 body {
   background-color: hsl(0, 0%, 8%);
+  color: hsl(0, 0%, 100%);
 }
 
 /*# sourceMappingURL=styles.css.map */
