@@ -25,9 +25,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
-
+- My solution URL: [Link](https://geo86.github.io/FM-challenge-3--social-links-profile/)
 
 ### Built with
 
