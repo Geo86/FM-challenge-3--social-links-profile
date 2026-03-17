@@ -3,14 +3,10 @@
 /* Simple CSS Reset */
 
 /* Box sizing */
-*, *::before, *::after {
-  box-sizing: border-box;
-}
+*, *::before, *::after { box-sizing: border-box; }
 
 /* Remove default margins */
-body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd {
-  margin: 0;
-}
+body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd {  margin: 0; }
 
 /* Remove list styles */
 ul, ol {
@@ -38,20 +34,93 @@ img, picture {
 }
 
 /* Form elements inherit font */
-input, button, textarea, select {
-  font: inherit;
-}
+input, button, textarea, select { font: inherit; }
+
+
+/**************
+IMPORT FONTS
+**************/
+
 
 /*COLOR PALETTE*/
 
-$primary: hsl(75, 94%, 57%);
-$secondary: hsl(0, 0%, 12%);
-$tertiary:hsl(0, 0%, 20%);
+$primary-color: hsl(75, 94%, 57%);
+$secondary-color: hsl(0, 0%, 12%);
+$tertiary-color:hsl(0, 0%, 20%);
+$quaternary-color: #eeeeee;
 $light-color: hsl(0, 0%, 100%);
 $dark-color: hsl(0, 0%, 8%);
 
 
-body{
+
+main{
     background-color: $dark-color;
     color:$light-color;
+    font-family: "Inter";
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+
+    .card{
+      width: 350px;
+      background: $secondary-color;
+      display:flex;
+      flex-direction: column;
+      gap: 25px;
+      text-align: center;
+      padding: 40px 40px;
+      border-radius: 8px;
+
+      &__profile{ align-self: center;}
+
+      &__avatar{
+        border-radius: 50%;
+        max-width: 78px;
+        margin: 0 auto;
+        margin-top: 10px;
+      }
+
+      &__bio{ 
+        font-size: 0.75rem;
+        font-weight: 400;
+        color: $quaternary-color;
+      }
+
+      &__name{
+        font-size: 1.375rem;
+        font-weight: 400;
+        margin-top: 20px;
+      }
+      &__location{
+        font-size: 0.78rem;
+        color: $primary-color;
+        font-weight: 700;
+        margin-top: 6px;
+      
+      }
+      &__links{
+        display:flex;
+        flex-direction: column;
+        gap:15px;
+
+      }
+      
+      &__btn{
+        color: $quaternary-color;
+        background: $tertiary-color;
+        padding:5px;
+        border-radius: 8px;
+        font-size: 0.76rem;
+        font-weight: 600;
+        padding: 10px;
+        transition: color 0.3s ease-in, background-color 0.2s ease-in;
+      }
+
+      &__btn:hover{
+        background-color: $primary-color;
+        color: $secondary-color
+      }
+    }
 }
